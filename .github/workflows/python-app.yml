@@ -23,3 +23,5 @@ jobs:
 
       - name: Run Review Script
         run: python ./scripts/review.py
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
